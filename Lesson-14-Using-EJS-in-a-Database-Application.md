@@ -1,0 +1,3 @@
+[Lesson Page](https://github.com/Code-the-Dream-School/node-express-course/wiki/Lesson-14-Using-EJS-in-a-Database-Application)
+
+In lesson 14, CRUD operations for managed data are added. The sample solution uses the Job model, but students may elect to use the data model they created for lessons 9 through 11 instead. This lesson is intended to be short, so as to leave time for work on the student final projects.
