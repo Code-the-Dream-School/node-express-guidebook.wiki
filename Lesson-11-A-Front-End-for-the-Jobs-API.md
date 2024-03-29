@@ -1,0 +1,5 @@
+[Lesson Page](https://github.com/Code-the-Dream-School/node-express-course/wiki/Lesson-11-A-Front-End-for-the-Jobs-API)
+
+The video ends with lesson 10, but there are still some concepts we want to convey. Lesson 11 is kind of an oddball, because in it the students build a front end for the existing jobs API back end. This is intended to show how the front end and back end fit together. The front end calls the back end using the fetch API. Now, the front end is crude — I didn’t even style it with any CSS. But I think it does explain how to make the fetch calls, including logon to retrieve a JWT token and using that token in subsequent requests. I do caution the students that storing the token in browser local storage, while an all too common practice, is not good for security.
+
+This link gives the completed assignment: [https://github.com/Code-the-Dream-School/jobs-api-ui-new](https://github.com/Code-the-Dream-School/jobs-api-ui-new)
