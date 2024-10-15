@@ -6,8 +6,6 @@ Each Wiki Page on this repository will cover each lesson for the class.  Please 
 
 Thank you for sharing your time with our organization and, more importantly, our students!
 
-***
-
 # Onboarding for new mentors
 
 Check out our onboarding resources on the [Getting Started](https://github.com/Code-the-Dream-School/node-express-guidebook/wiki/Getting-Started) page!
