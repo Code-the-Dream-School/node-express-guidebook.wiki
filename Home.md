@@ -8,7 +8,11 @@ Thank you for sharing your time with our organization and, more importantly, our
 
 ***
 
-# _Overview_
+# Onboarding for new mentors
+
+Check out our onboarding resources on the [Getting Started](https://github.com/Code-the-Dream-School/node-express-guidebook/wiki/Getting-Started) page!
+
+# Overview
 
 This wiki/repository is intended to provide ideas on how to prepare for mentor sessions for the Node/Express course.  There are also resources helpful for reviewers.  The first 10 lessons of the course are based on a freecodecamp.org video, which has an accompanying github repository.  Each student forks a copy of the repository and implements a series of programs similar to the work that the instructor does in the video.  For each of the projects in the video, answers are provided as part of the repository, but in a different directory from the student's work.  We even tell the students about this, so that, while they are supposed to try to do their own work, they can refer to the answers if they get stuck.  For lessons 1-4, the student exercises differ from the video, so that the students can be creative, but for lessons 5-8, the student is asked to match what the instructor does.
 
