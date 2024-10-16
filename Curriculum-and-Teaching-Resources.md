@@ -1,7 +1,7 @@
-* Lesson 01: Node Introduction
-* Lesson 02: NPM and Async Patterns
-* Lesson 03: Introduction to Express
-* Lesson 04: Middleware REST Methods and Postman
+* [Lesson 01: Node Introduction](https://github.com/Code-the-Dream-School/node-express-guidebook/wiki/Lesson-01-Node-Introduction)
+* [Lesson 02: NPM and Async Patterns](https://github.com/Code-the-Dream-School/node-express-guidebook/wiki/Lesson-02-NPM-and-Async-Patterns)
+* [Lesson 03: Introduction to Express](https://github.com/Code-the-Dream-School/node-express-guidebook/wiki/Lesson-03-Introduction-to-Express)
+* [Lesson 04: Middleware REST Methods and Postman](https://github.com/Code-the-Dream-School/node-express-guidebook/wiki/Lesson-04-Middleware-REST-Methods-and-Postman)
 * Lesson 05: Task Manager API Part 1
 * Lesson 06: Task Manager API Part 2
 * Lesson 07: Using Query Parameters
