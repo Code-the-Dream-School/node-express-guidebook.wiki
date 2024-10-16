@@ -1,5 +1,3 @@
-# Node/Express Curriculum Content
-
 * Lesson 01: Node Introduction
 * Lesson 02: NPM and Async Patterns
 * Lesson 03: Introduction to Express
